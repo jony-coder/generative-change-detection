@@ -4,7 +4,7 @@
 
 A change point is a moment where a system's dynamics change. This project treats change detection as a *probabilistic forecasting* problem: train a generative model of
 
-$$p_\theta(\,x_{t:t+H}\;\mid\;x_{t-C:t}\,)$$
+$$p_\theta(x_{t:t+H} \mid x_{t-C:t})$$
 
 on stationary behaviour only, then flag times where what actually happened was **surprising under the model**. The question is when a flexible generative model (a normalizing flow, or flow matching) does better than Gaussian/linear surprise, and whether its predictive uncertainty is **calibrated**.
 
