@@ -1,0 +1,109 @@
+{
+  "family": "ar",
+  "n_change_points": 127,
+  "config": {
+    "context": 48,
+    "horizon": 16,
+    "q": 0.995,
+    "margin": 25,
+    "min_dist": 50,
+    "smooth": 5,
+    "n_train": 200,
+    "n_null": 30,
+    "n_test": 40,
+    "seed": 0,
+    "epochs": 60
+  },
+  "results": {
+    "glr": {
+      "name": "GLR (two-window Gaussian)",
+      "threshold": 13.845296736094083,
+      "fit_seconds": 0.0,
+      "precision": 0.8932038834951457,
+      "recall": 0.7244094488188977,
+      "f1": 0.8,
+      "mean_abs_delay": 2.902173913043478,
+      "tp": 92,
+      "fp": 11,
+      "fn": 35,
+      "total_seconds": 0.5
+    },
+    "localar": {
+      "name": "Local AR(4) (refit per window)",
+      "threshold": 2.015618659265971,
+      "fit_seconds": 0.0,
+      "precision": 0.7361111111111112,
+      "recall": 0.8346456692913385,
+      "f1": 0.7822878228782288,
+      "mean_abs_delay": 2.169811320754717,
+      "tp": 106,
+      "fp": 38,
+      "fn": 21,
+      "total_seconds": 1.2
+    },
+    "lingauss": {
+      "name": "Linear-Gaussian (learned)",
+      "threshold": 2.2605738501302386,
+      "fit_seconds": 0.0,
+      "precision": 0.5462962962962963,
+      "recall": 0.4645669291338583,
+      "f1": 0.502127659574468,
+      "mean_abs_delay": 3.440677966101695,
+      "tp": 59,
+      "fp": 49,
+      "fn": 68,
+      "coverage": {
+        "0.50": 0.5103274828767124,
+        "0.80": 0.8046875,
+        "0.90": 0.8959225171232876,
+        "0.95": 0.9424229452054794
+      },
+      "crps": 0.37598785854102373,
+      "total_seconds": 0.4
+    },
+    "flow": {
+      "name": "Normalizing flow (RealNVP)",
+      "threshold": 1.5474488898014516,
+      "fit_seconds": 26.2,
+      "precision": 0.6606060606060606,
+      "recall": 0.8582677165354331,
+      "f1": 0.7465753424657535,
+      "mean_abs_delay": 2.4128440366972477,
+      "tp": 109,
+      "fp": 56,
+      "fn": 18,
+      "coverage": {
+        "0.50": 0.499197345890411,
+        "0.80": 0.7926476883561644,
+        "0.90": 0.8915881849315068,
+        "0.95": 0.9401755136986302
+      },
+      "crps": 0.3693551185682164,
+      "best_val_loss": 1.1497891229653507,
+      "epochs_run": 18,
+      "total_seconds": 28.7
+    },
+    "fm": {
+      "name": "Flow matching (energy score)",
+      "threshold": 1.5037811276779192,
+      "fit_seconds": 34.8,
+      "precision": 0.64,
+      "recall": 0.5039370078740157,
+      "f1": 0.5638766519823788,
+      "mean_abs_delay": 2.203125,
+      "tp": 64,
+      "fp": 36,
+      "fn": 63,
+      "coverage": {
+        "0.50": 0.4704088184931507,
+        "0.80": 0.7628424657534246,
+        "0.90": 0.8623715753424658,
+        "0.95": 0.9183433219178082
+      },
+      "crps": 0.37159265883952936,
+      "best_val_loss": 1.4918679475784302,
+      "epochs_run": 30,
+      "total_seconds": 58.9
+    }
+  }
+}
